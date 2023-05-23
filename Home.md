@@ -3,7 +3,7 @@ Welcome to the Inclusive-naming wiki!
 print "hello world"
 ````
 
-normal text
+normal text line
 
 ````mermaid
 flowchart TD
