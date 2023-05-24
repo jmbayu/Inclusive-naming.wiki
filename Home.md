@@ -1,24 +1,12 @@
 Welcome to this wiki!
-````python
-    def __init__(self, *largs, **kargs):
-        pass
-    def _private(self, *largs, **kargs):
-        pass
-    def public(self, *largs, **kargs):
-        pass
-    class A:
-        pass
-    class B:
-        pass
+more text
 
-    print("hello world")
-````
-
-bash script
-````bash
-    ls -lrt /home/user
-````
-
+```mermaid
+graph TD
+A[Client] --> B[Load Balancer]
+B --> C[Server01]
+B --> D[Server02]
+```
 normal text line
 
 ````mermaid
@@ -41,11 +29,24 @@ flowchart LR
   end
 ````
 
-more text
+`This is a code block.`
+````python
+    def __init__(self, *largs, **kargs):
+        pass
+    def _private(self, *largs, **kargs):
+        pass
+    def public(self, *largs, **kargs):
+        pass
+    class A:
+        pass
+    class B:
+        pass
 
-```mermaid
-graph TD
-A[Client] --> B[Load Balancer]
-B --> C[Server01]
-B --> D[Server02]
-```
+    print("hello world")
+````
+
+bash script
+````bash
+    ls -lrt /home/user
+````
+
