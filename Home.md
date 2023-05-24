@@ -1,13 +1,29 @@
-Welcome to the Inclusive-naming wiki!
+Welcome to this wiki!
 ````python
-print "hello world"
+    def __init__(self, *largs, **kargs):
+        pass
+    def _private(self, *largs, **kargs):
+        pass
+    def public(self, *largs, **kargs):
+        pass
+    class A:
+        pass
+    class B:
+        pass
+
+    print("hello world")
+````
+
+bash script
+````bash
+    ls -lrt /home/user
 ````
 
 normal text line
 
 ````mermaid
 flowchart LR
-subgraph an_instance_name
+  subgraph an_instance_name
     subgraph anode
         A[Christmas] -->|Get money| B(Go shopping)
         B --> C{Let me think}
@@ -16,11 +32,20 @@ subgraph an_instance_name
         C -->|Three| F[fa:fa-car Car]
     end
     subgraph bnode
-        bA[Christmas] -->|Get money| bB(Go shopping)
+        bA[Easter] -->|Get money| bB(Go shopping)
         bB --> bC{Let me think}
         bC -->|One| bD[Laptop]
         bC -->|Two| E[iPhone]
         bC -->|Three| bF[fa:fa-car Car]
     end
-end
+  end
 ````
+
+more text
+
+```mermaid
+graph TD
+A[Client] --> B[Load Balancer]
+B --> C[Server01]
+B --> D[Server02]
+```
